@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Sanchita! 👋
 
-<!--
-**sg-creates/sg-creates** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year Data Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Currently learning Git, GitHub and C programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Exploring Python, Data Science and Machine Learning.
+
+🔭 Working on building my programming skills and creating my first projects.
+
+🎯 Goal: Become a skilled developer and keep learning new technologies.
+
+### 🛠️ Technologies I'm Learning
+- C Programming
+- Git & GitHub
+- Python (Upcoming)
+
+### 📌 Current Focus
+- Strengthening programming fundamentals
+- Learning version control
+- Building projects for my portfolio
+
+### 📫 Connect with Me
+- GitHub: [My GitHub Profile](https://github.com/sg-creates)
+
+---
+
+⭐ Thanks for visiting my profile!
